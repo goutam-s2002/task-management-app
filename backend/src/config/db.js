@@ -63,7 +63,7 @@ async function initDB() {
       waitForConnections: true,
       connectionLimit: 10,
       queueLimit: 0,
-      connectTimeout: 4000
+      connectTimeout: 15000
     };
 
     if (process.env.TIDB_SSL === 'true') {
